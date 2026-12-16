@@ -6,13 +6,13 @@ on:
     paths:
       - 'src/**'
       - 'examples/**'
-      - '.github/workflows/linux_examples.yml'
+      - '.github/workflows/build_examples_linux.yml'
   pull_request:
-    branches: [ master ]
+    branches: [ raylib ]
     paths:
       - 'src/**'
       - 'examples/**'
-      - '.github/workflows/linux_examples.yml'
+      - '.github/workflows/build_examples_linux.yml'
 
 permissions:
   contents: read
