@@ -27,10 +27,7 @@ jobs:
     - name: Add MSBuild to PATH
       uses: microsoft/setup-msbuild@v3
 
-    - name: Build Library (MSVC16)
-      run: |
-        cd projects/VS2019
-        msbuild.exe raylib.sln /property:Configuration=Release /property:Platform=x86
-        cd ../..
+    - name: Build the library and examples (Release x86)
+      working-directory: projects/VS2022
+      run: msbuild.exe raylib.sln /m /property:Configuration=Release /property:Platform=x86
       shell: cmd
-
